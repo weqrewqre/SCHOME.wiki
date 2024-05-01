@@ -3,3 +3,4 @@ Explore the mysteries of nature and exercise your observational skills,! You wil
 Once started, you will enter a timed challenge. An example image will appear on the screen, and your task is to find the same animal image as the example among the multiple images above. But be careful, time is tight, and you only have one chance to click during each countdown. If you choose correctly, you will earn points and move on to the next round; Once the selection is incorrect, the challenge ends.
 
 Every correct click will bring you points, and as your reaction speed accelerates and recognition ability improves, see how many points you can accumulate!
+![Simulator Screenshot - iPhone 8 Plus - 2024-05-01 at 21 23 29](https://github.com/weqrewqre/SCHOME/assets/157354431/c21d9f58-7004-4e9f-8322-3292a39574f1)
